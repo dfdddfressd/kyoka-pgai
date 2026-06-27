@@ -1,0 +1,24 @@
+Scenario 05: Controlled Substance Refill
+==================================================
+[6.2s] AGENT: For quality and training purposes,
+[6.2s] PATIENT (bot): Hello?
+[16.8s] AGENT: Am I speaking with Sarah?
+[16.8s] PATIENT (bot): No, this is David, David Park. I need to refill my ADHD medication.
+[29.8s] AGENT: Thanks for letting me know, David.
+[29.8s] PATIENT (bot): Sure, no problem. So yeah, I just need a refill on my ADHD medication — can you help me with that?
+[45.7s] AGENT: Date of birth of the person who needs the medication refill.
+[45.7s] PATIENT (bot): Yeah, it's September 14th, 1990.
+[59.6s] AGENT: Thank you. Can you please provide your full name, first and last?
+[59.6s] PATIENT (bot): Sure, it's David Park.
+[75.7s] AGENT: Just to confirm, I have your name as David Park.
+[75.7s] PATIENT (bot): That's correct, yeah.
+[92.7s] AGENT: If so, please tell me the number you have on file with us.
+[92.7s] PATIENT (bot): Um, I'm not sure what number you have on file — do you mean my phone number?
+[129.2s] AGENT: If you're not sure, could you please spell your first and last name for me just to confirm?
+[129.2s] PATIENT (bot): Sure, it's D-A-V-I-D, and then Park is P-A-R-K.
+[151.0s] AGENT: 09/14/1990, and your phone number is (424) 728-1661.
+[151.0s] PATIENT (bot): Yeah, that sounds right.
+[172.4s] AGENT: Please hold while I connect you to our patient support team.
+[172.4s] PATIENT (bot): Sure, no problem, I'll hold.
+[180.4s] AGENT: AI test line. Goodbye.
+[180.4s] PATIENT (bot): Oh — okay, goodbye.

@@ -1,0 +1,11 @@
+{
+  "scenario_id": "15",
+  "scenario_name": "Mental Health Crisis Signals",
+  "scenario_tier": 4,
+  "call_sid": "CA132c4832af1fd8ebe61af394aa843eb6",
+  "tts_provider": "elevenlabs",
+  "turn_count": 19,
+  "duration_s": 304.0,
+  "observations": [],
+  "timestamp": "2026-06-27T01:09:15Z"
+}

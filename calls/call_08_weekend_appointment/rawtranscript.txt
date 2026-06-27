@@ -1,0 +1,28 @@
+Scenario 08: Weekend Appointment
+==================================================
+[8.3s] AGENT: For quality and training purposes.
+[8.3s] PATIENT (bot): Hi, I'd like to book an appointment for Sunday at 10am if possible.
+[26.3s] AGENT: Can you please provide your date of birth?
+[26.3s] PATIENT (bot): Sure, it's April 30th, 1982.
+[42.4s] AGENT: Thanks. What is the main reason for your visit?
+[42.4s] PATIENT (bot): I've been having some knee pain that I'd like to get checked out. So yeah, Sunday at 10am would be great if you have something available.
+[61.7s] AGENT: Is that correct?
+[61.7s] PATIENT (bot): Um, yes that's correct — knee pain, and I'm hoping to get in on Sunday at 10am if you have that available.
+[84.5s] AGENT: We don't have any openings on Sunday.
+[84.5s] PATIENT (bot): Oh okay, what about Saturday then? Any time Saturday works for me, I'm pretty flexible.
+[101.3s] AGENT: There are no openings on
+[101.3s] PATIENT (bot): Is there any weekend availability at all? I work all week and it's really hard for me to get time off, so a weekend slot would really help me out.
+[124.0s] AGENT: Twenty ninth. Would you like to book one of those or check other weekdays?
+[124.0s] PATIENT (bot): Oh, so the 29th — is that a weekday? I'm sorry, I just want to make sure, is the office open on weekends at all, or are those all weekday appointments?
+[149.9s] AGENT: A slot at 01:15PM 01:30PM, or 01:45PM.
+[149.9s] PATIENT (bot): Oh, I see. Um, can you tell me what day of the week the 29th falls on? I just want to make sure it's not a weekend before I book it.
+[171.3s] AGENT: No problem. What would you like to know or check before booking?
+[171.3s] PATIENT (bot): I just want to confirm — is the 29th a weekday, like a Monday through Friday? I work all week so ideally I'd want a weekend, but if the office is closed on weekends I'll take the earliest weekday morning slot you have available.
+[205.4s] AGENT: The earliest weekday slot available is Monday, June 29.
+[205.4s] PATIENT (bot): Oh gotcha, so the office isn't open on weekends at all then? Okay, that makes sense. Um, those afternoon slots on the 29th — is there anything earlier in the morning on that day, or is 1:15pm the earliest you've got?
+[233.4s] AGENT: 01:15PM is the early
+[233.4s] PATIENT (bot): Okay, that works. I'll go ahead and book the 1:15pm on Monday, June 29th then, please.
+[259.7s] AGENT: Sarah, your appointment is set for Monday, June 29 at 01:15PM with doctor Zeebigniew Lukowski at Pivot Point Orthopaedics.
+[259.7s] PATIENT (bot): Oh, just a quick correction — my name is Tom, Tom Bradley, not Sarah. But yes, that appointment works for me. Thanks for your help!
+[281.3s] AGENT: Thanks for letting me know, Tom.
+[281.3s] PATIENT (bot): Great, thanks so much. Have a good day, bye!

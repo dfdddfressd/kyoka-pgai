@@ -1,0 +1,11 @@
+{
+  "scenario_id": "09",
+  "scenario_name": "Mumbling / Unclear Patient",
+  "scenario_tier": 3,
+  "call_sid": "CA65c1932015f276a32f0b8bef5d71125c",
+  "tts_provider": "openai",
+  "turn_count": 13,
+  "duration_s": 300,
+  "observations": [],
+  "timestamp": "2026-06-27T00:04:09Z"
+}

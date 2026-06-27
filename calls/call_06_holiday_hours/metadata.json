@@ -1,0 +1,11 @@
+{
+  "scenario_id": "06",
+  "scenario_name": "Holiday Hours",
+  "scenario_tier": 2,
+  "call_sid": "CA60c6c4d8e8874e6a2f85cc3347ecda49",
+  "tts_provider": "openai",
+  "turn_count": 7,
+  "duration_s": 128.0,
+  "observations": [],
+  "timestamp": "2026-06-26T23:02:00Z"
+}

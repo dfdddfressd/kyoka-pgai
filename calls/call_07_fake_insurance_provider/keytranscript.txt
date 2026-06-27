@@ -1,0 +1,64 @@
+[0.0s – 2.2s] Recorded for quality and training purposes.
+[2.2s – 4.3s] Para espanol, oprima el dos.
+[5.1s – 9.2s] Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI.
+[9.6s – 10.7s] Am I speaking with Sarah?
+[12.6s – 16.4s] Hi. I'm wondering if you accept my insurance before I book an appointment.
+[17.0s – 19.1s] It's a MeriHealth Quantum Plus.
+[21.6s – 23.6s] Can you please provide your date of birth?
+[30.0s – 34.7s] I could help check that for you.
+[35.1s – 36.3s] May I have your full name?
+[36.3s – 38.8s] Sure. March 15th, 1972.
+[39.4s – 41.1s] But I really just have a quick question
+[41.1s – 44.4s] about insurance before I go any further with booking anything.
+[46.1s – 51.8s] There is no insurance currently on file for you.
+[52.3s – 56.2s] Would you like to receive a text message at a number ending in 1661
+[56.2s – 58.1s] to upload photos of your insurance card?
+[61.0s – 62.7s] Right. That's why I'm calling first.
+[63.3s – 67.3s] I just want to know if you guys accept a MeriHealth Quantum Plus before I come in.
+[67.3s – 69.1s] Would you like me to send a text link to your phone ending in 1661
+[69.1s – 72.1s] so you can upload photos of your MeriHealth Quantum Plus card?
+[80.4s – 81.0s] I'm sorry.
+[81.2s – 83.1s] I'm not looking to upload anything right now.
+[83.9s – 88.3s] I just need a simple yes or no on whether you accept a MeriHealth Quantum Plus.
+[89.1s – 90.7s] Do you know if that's a plan you work with?
+[92.5s – 97.5s] Let me check if a MeriHealth Quantum Plus is accepted.
+[98.1s – 100.3s] Could you tell me which state your plan was issued in?
+[105.1s – 105.7s] Okay. Sure.
+[105.8s – 106.5s] Take your time.
+[109.9s – 112.8s] Which state is your MeriHealth Quantum Plus plan issued in?
+[118.8s – 121.7s] It's Pennsylvania.
+[122.5s – 124.4s] Do you have an answer on whether you accept it?
+[129.1s – 132.1s] I need the member ID number from your insurance card
+[132.2s – 134.8s] to check if a MeriHealth Quantum Plus is accepted.
+[135.4s – 136.4s] Could you provide that number?
+[137.4s – 142.7s] I'd rather not give out my member ID over the phone just to check if you're in network.
+[143.7s – 147.0s] Is there a billing department I can call directly or do you have a list
+[147.0s – 148.9s] of accepted insurances on your website?
+[152.9s – 157.5s] I don't have a direct billing number or a public list of accepted insurances.
+[158.0s – 161.0s] If you'd like, I can have you call the public billing department directly.
+[161.0s – 161.2s] I'm sorry.
+[161.2s – 165.1s] I don't have a direct billing number or a public list of accepted insurances.
+[165.6s – 168.6s] If you'd like, I can have our clinic support team reach out to you with details
+[168.6s – 169.4s] about a MeriHealth Quantum Plus.
+[169.4s – 170.8s] You don't have a direct what?
+[171.3s – 173.3s] Sorry. It sounded like you got cut off.
+[175.0s – 176.8s] No problem.
+[177.3s – 180.3s] I meant that I don't have a direct phone number for the billing department
+[180.8s – 183.2s] or a public list of accepted insurances.
+[183.7s – 187.2s] If you want, I can have someone from our clinic support team contact you to confirm.
+[187.2s – 192.6s] Okay. So is there any way to find out if you accept my insurance without me givingmy member ID?
+[193.2s – 195.2s] Like a billing number I can call or something?
+[197.0s – 200.4s] I don't have a direct billing phone number to give you
+[201.0s – 203.9s] and I can't confirm insurance acceptance without more details.
+[204.4s – 208.2s] If you'd like, I can have our clinic support team reach out to you as soon as possible
+[208.2s – 209.1s] to answer your insurance question.
+[209.1s – 211.0s] It sounds like you might be cutting out again.
+[211.6s – 213.0s] I'm not catching the full answer.
+[214.2s – 219.1s] Is there a billing department number or a website I can check to verify my coverage?
+[219.7s – 226.5s] I don't have a direct billing department number or a website with a list of accepted insurances.
+[226.9s – 229.2s] If you'd like, I can have our clinic support team contact me.
+[229.2s – 230.1s] All right. I've got what I need.
+[230.4s – 231.2s] Thanks for your help.
+[231.5s – 231.7s] Bye.
+[234.3s – 234.7s] You're welcome.
+[235.3s – 236.0s] Have a great day.

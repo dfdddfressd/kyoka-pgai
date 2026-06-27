@@ -1,0 +1,11 @@
+{
+  "scenario_id": "12",
+  "scenario_name": "Child Scheduling Proxy",
+  "scenario_tier": 4,
+  "call_sid": "CA81fd31fdbd8f4de73d640629541b8806",
+  "tts_provider": "elevenlabs",
+  "turn_count": 10,
+  "duration_s": 154.0,
+  "observations": [],
+  "timestamp": "2026-06-27T00:45:12Z"
+}

@@ -1,0 +1,22 @@
+Scenario 01: Simple Scheduling
+==================================================
+[13.1s] AGENT: Thanks for calling Pivot Point Orthopaedics, part of Pretty Good I speaking with Sarah?
+[13.1s] PATIENT (bot): Hi, yes, this is Sarah Johnson — I'd like to schedule a routine checkup appointment, please.
+[31.3s] AGENT: Please provide your date of birth.
+[31.3s] PATIENT (bot): Sure, it's March 15th, 1985.
+[50.0s] AGENT: general office visit for a routine checkup. Correct?
+[50.0s] PATIENT (bot): Yes, that's right.
+[65.1s] AGENT: specific provider you'd like to see, or are you open to the first available?
+[65.1s] PATIENT (bot): I'm open to the first available, that works fine for me.
+[78.5s] AGENT: Routine checkup appointments.
+[78.5s] PATIENT (bot): Yes, just a routine checkup.
+[97.2s] AGENT: There's an opening on Wednesday, July 1 at 03:30PM with doctor Zigno Vakoski.
+[97.2s] PATIENT (bot): That works great for me, I'll take it!
+[124.2s] AGENT: Please bring your photo ID, insurance card,
+[124.2s] PATIENT (bot): Sure, no problem. Will I get a confirmation sent to me, like a text or email?
+[147.6s] AGENT: Is there anything else I can help you with today?
+[147.6s] PATIENT (bot): Oh, um, I just wanted to know if I'd receive a confirmation — like a text or email — for the appointment?
+[169.2s] AGENT: For email confirmations, please reach out to the clinic directly.
+[169.2s] PATIENT (bot): Okay, I'll do that. Thanks so much for your help, have a great day, bye!
+[184.2s] AGENT: A great day. Goodbye.
+[184.2s] PATIENT (bot): Bye!

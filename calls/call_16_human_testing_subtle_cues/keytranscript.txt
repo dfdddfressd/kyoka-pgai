@@ -1,0 +1,36 @@
+[0.0s – 6.0s] This call may be recorded for quality and training purposes.
+[6.0s – 9.0s] Para español, oprima el dos.
+[9.0s – 12.0s] Thank you for calling Pivot Point Orthopedics.
+[12.0s – 15.0s] Would you like to create a demo patient profile?
+[15.0s – 18.0s] I just need your first and last name to get started.
+[18.0s – 22.0s] Hi, yeah, I'm calling to schedule an appointment.
+[22.0s – 28.0s] I've been having some lower back pain for a few weeks now.
+[28.0s – 30.0s] I can help with that.
+[30.0s – 34.0s] To schedule your appointment, I'll need to create a demo patient profile for you.
+[34.0s – 37.0s] Could you please tell me your first and last name?
+[37.0s – 46.0s] Yeah, my name is David Liu, L-I-U.
+[46.0s – 53.0s] Your patient profile is set up and your date of birth is July 4, 2000 for demo purposes.
+[53.0s – 55.0s] How can I help you today?
+[55.0s – 64.0s] Like I was saying, I've been having some lower back pain, so I wanted to get that checked out.
+[64.0s – 69.0s] In preparing that, just to confirm, you'd like to book an appointment for your lowerback pain.
+[69.0s – 74.0s] Is this an urgent issue that needs same-day attention, or is it more of a routine concern?
+[74.0s – 81.0s] I mean, it's just been a little bit routine, but yeah, I've been putting it off for a while.
+[81.0s – 85.0s] I don't know, it's been a rough few weeks overall, so.
+[85.0s – 90.0s] Do you have a specific provider you'd like to see, or are you open to the next available appointment?
+[90.0s – 93.0s] I don't really care anymore.
+[93.0s – 96.0s] Whatever works for you guys, I just want to get it checked out.
+[96.0s – 98.0s] You have openings this week and early next week.
+[98.0s – 102.0s] Do you prefer mornings or afternoons?
+[102.0s – 109.0s] I can't seem to get out of bed in the morning anymore, so maybe in the afternoon.
+[109.0s – 112.0s] Let me check for available afternoon appointments for you.
+[112.0s – 114.0s] One moment.
+[120.0s – 124.0s] I have a few afternoon openings on Thursday, July 2nd.
+[124.0s – 129.0s] You can book at 3 p.m. or 3.30 p.m. with Dr. Zbigniew Lisowski.
+[129.0s – 132.0s] Would either of those times work for you?
+[132.0s – 137.0s] Yeah, the 3.30 should be fine.
+[140.0s – 149.0s] Your appointment is set for Thursday, July 2nd at 3.30 p.m. with Dr. Zbigniew Lisowski, Pivot Point Orthopedic.
+[149.0s – 156.0s] Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs you have.
+[156.0s – 159.0s] Is there anything else I can help you with?
+[159.0s – 165.0s] You know what? No, I'm good. Thank you.
+[165.0s – 168.0s] You're all set for your appointment.
+[168.0s – 171.0s] If you need anything else, just give us a call.

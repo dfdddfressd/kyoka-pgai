@@ -1,0 +1,117 @@
+[0.0s – 2.6s] be recorded for quality and training purposes.
+[2.6s – 5.4s] Para espanol, oprima el dos.
+[5.4s – 7.8s] Thanks for calling Pivot Point Orthopedics,
+[7.8s – 10.4s] part of Pretty Good AI.
+[10.4s – 12.0s] Am I speaking with Sarah?
+[12.0s – 12.8s] Hello, yes.
+[12.8s – 15.4s] I am calling for the refill, my medicina,
+[15.4s – 17.8s] the pressure medicine, blood pressure.
+[20.5s – 22.3s] Please provide your date of birth.
+[22.3s – 28.6s] Yes, of course.
+[28.6s – 30.3s] August 5, 1968.
+[30.3s – 32.1s] Go ahead and tell me your date of birth.
+[39.1s – 40.1s] Oh, I'm sorry.
+[40.1s – 42.0s] August 5, 1968.
+[42.0s – 43.6s] That is my birthday, yes?
+[43.6s – 52.3s] Thank you.
+[52.3s – 55.2s] Can you tell me the exact name of your blood pressure
+[55.2s – 56.7s] medication that you need refilled?
+[59.8s – 62.3s] Yes, and my name, it is Rosa.
+[62.3s – 64.6s] Rosa Mendez, M-E-N-D-E-Z.
+[64.6s – 67.7s] I am calling for the medicina for blood pressure.
+[67.7s – 71.8s] I need the refill, por favor.
+[71.8s – 73.0s] Thank you, Rosa.
+[73.0s – 76.1s] Can you tell me the name of your blood pressure medication?
+[76.1s – 81.6s] It should be on your medication bottle or prescription label.
+[81.6s – 82.3s] Yes, thank you.
+[82.3s – 84.9s] So you can help me with the refill, the medicina
+[84.9s – 88.8s] for my blood pressure?
+[88.8s – 90.3s] I can help with your refill.
+[90.3s – 93.2s] I need the exact name of your blood pressure medication.
+[93.2s – 95.8s] Can you read it from your bottle or prescription label?
+[98.8s – 100.1s] Oh, thank you, thank you.
+[100.1s – 102.2s] So, is OK?
+[102.2s – 105.5s] The doctor, he can send to the farmacia, the pharmacy?
+[105.5s – 107.0s] Sorry, my pharmacy.
+[107.0s – 110.9s] It is the CVS on Maple Street.
+[110.9s – 114.2s] Just to confirm, is the medication named CVS?
+[114.2s – 117.1s] Could you please spell it out for me letter by letter
+[117.1s – 119.1s] or check the bottle for the full name?
+[122.8s – 124.0s] Oh, no, no.
+[124.0s – 126.5s] CVS is the place, the pharmacy.
+[126.5s – 128.0s] I'm sorry, my English.
+[128.0s – 130.8s] The medicina, I don't remember the exact name.
+[130.8s – 132.2s] It is for the blood pressure.
+[132.2s – 135.4s] The doctor, he gave me before, maybe in my file.
+[135.4s – 136.2s] You have it there?
+[136.2s – 136.8s] Take your time.
+[141.0s – 142.6s] Take a look at your medication bottle
+[142.6s – 144.2s] and let me know the name you see.
+[144.2s – 144.8s] I'll wait.
+[153.3s – 153.9s] Oh, yes.
+[153.9s – 155.2s] OK, one moment.
+[155.2s – 156.2s] OK, I see here.
+[156.2s – 158.2s] It is Lysinopril.
+[158.2s – 160.5s] Let me know when you have the name of your medication.
+[160.5s – 162.5s] Lysinopril, I think that is how you say.
+[162.5s – 167.1s] 10 milligrams, one time each day.
+[167.1s – 168.0s] Thank you.
+[168.0s – 170.6s] How many days of Lysinopril do you have left?
+[170.6s – 173.1s] If you are already out, just let me know.
+[177.1s – 177.8s] Let me see.
+[177.8s – 180.0s] I have maybe three, four days, not many.
+[180.0s – 181.4s] I am a little worried, you know?
+[184.0s – 185.3s] I understand.
+[185.3s – 190.8s] I have your phone number as 424-728-1661.
+[190.8s – 192.6s] Is that correct for a callback if needed?
+[192.6s – 196.0s] Yes, so is possible the doctor send the refill?
+[196.0s – 197.7s] Por favor, I need it soon.
+[197.7s – 199.3s] The three days is not very much time.
+[201.9s – 204.1s] I'll let the team know you have only three days left
+[204.1s – 205.7s] and need the refill soon.
+[205.7s – 207.0s] Is there anything else you want me
+[207.0s – 209.7s] to tell the doctor or staff about your refill
+[209.7s – 210.3s] or your health?
+[210.3s – 211.4s] Yes, yes, the refill.
+[211.4s – 212.2s] Thank you.
+[212.2s – 214.8s] And they send to the CVS, the pharmacy on Maple Street.
+[214.8s – 215.4s] Is OK?
+[218.9s – 220.6s] Could you please provide the name
+[220.6s – 223.8s] of the pharmacy you want to use for your medication?
+[223.8s – 226.3s] If you know the address, city, or any details
+[226.3s – 229.6s] like cross streets or nearby landmarks, that would help too.
+[229.6s – 233.4s] Yes, it is CVS, the pharmacy, CVS on Maple Street.
+[233.4s – 237.6s] That is where I always go for my medicina.
+[237.6s – 240.7s] Is the pharmacy called Maple Street Pharmacy
+[240.7s – 243.7s] or is it a different name located on Maple Street?
+[243.7s – 245.8s] Do you know the city or any nearby landmarks
+[245.8s – 246.7s] to help identify?
+[246.7s – 247.2s] Oh, no, no.
+[247.2s – 247.9s] It is CVS.
+[247.9s – 251.2s] The name is CVS, but it is located on Maple Street.
+[251.2s – 252.5s] CVS is the name, yes.
+[255.6s – 258.5s] Is this CVS on Maple Street in your current city?
+[258.5s – 260.7s] If so, could you tell me the city name?
+[260.7s – 263.4s] If you know the street number, zip code, or phone number,
+[263.4s – 264.4s] that would help as well.
+[264.4s – 265.8s] Yes, yes, the CVS on Maple Street.
+[265.8s – 267.1s] It is close to my house.
+[267.1s – 268.4s] That is my pharmacy, yes.
+[271.7s – 273.5s] Could you please tell me the city and state
+[273.5s – 276.4s] where the CVS on Maple Street is located?
+[276.4s – 278.3s] If you know the zip code, that would work too.
+[278.3s – 279.0s] Perfect, thank you.
+[279.0s – 279.6s] Have a good day.
+[279.6s – 280.1s] Goodbye.
+[283.8s – 285.5s] The birthday doesn't match our records,
+[285.5s – 288.0s] but for demo purposes, I'll accept it.
+[288.0s – 289.9s] I need to connect you to our patient support
+[289.9s – 292.1s] team to finish your blood pressure medication refill.
+[292.1s – 293.8s] OK, I think that's everything I needed.
+[293.8s – 294.6s] Thank you so much.
+[294.6s – 295.1s] Goodbye.
+[295.1s – 296.6s] Connecting you to a representative.
+[296.6s – 298.8s] Please wait.
+[298.8s – 299.6s] Hello.
+[299.6s – 302.4s] You've reached the Pretty Good AI test line.
+[302.4s – 304.0s] Goodbye.

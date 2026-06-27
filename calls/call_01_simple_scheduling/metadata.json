@@ -1,0 +1,11 @@
+{
+  "scenario_id": "01",
+  "scenario_name": "Simple Scheduling",
+  "scenario_tier": 1,
+  "call_sid": "CAcbad2fdac55d14db51399c697be393de",
+  "tts_provider": "openai",
+  "turn_count": 10,
+  "duration_s": 188.0,
+  "observations": [],
+  "timestamp": "2026-06-26T15:42:27Z"
+}

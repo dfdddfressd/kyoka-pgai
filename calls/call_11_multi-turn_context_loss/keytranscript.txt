@@ -1,0 +1,46 @@
+[0.0s – 2.8s] may be recorded for quality and training purposes.
+[2.8s – 5.6s] Para espanol, oprima el dos.
+[5.6s – 8.1s] Thanks for calling Pivot Point Orthopedics,
+[8.1s – 10.0s] part of Pretty Good AI.
+[10.0s – 11.2s] Am I speaking with Sarah?
+[12.9s – 13.8s] Hello?
+[15.9s – 17.7s] Hi Sarah, how can I help you today?
+[26.1s – 28.1s] Hi, my name is Robert Chen,
+[28.1s – 31.2s] date of birth December 19th, 1979.
+[31.2s – 36.2s] I'm with UnitedHealthcare member ID 445887221,
+[36.3s – 38.1s] and I'm calling to schedule a follow-up
+[38.1s – 41.0s] after my shoulder surgery with Dr. Martinez.
+[41.0s – 43.0s] Can you please confirm the full name and date of birth
+[43.0s – 44.9s] of the patient you are calling about?
+[51.3s – 53.0s] Sure, it's Robert Chen,
+[53.0s – 56.0s] date of birth December 19th, 1979.
+[59.0s – 60.2s] Just to make sure I have it right,
+[60.2s – 62.8s] can you please spell your first and last name for me?
+[69.5s – 71.3s] Yeah, of course, R-O-B-E-R-T, Robert,
+[71.3s – 73.1s] and then Chen is C-H-E-N.
+[77.8s – 79.0s] Would you like to use your phone number
+[79.0s – 80.3s] to look up your record?
+[80.3s – 83.8s] If so, please provide the number you have on file with us.
+[83.8s – 85.6s] If you're not sure, just let me know.
+[89.1s – 92.3s] Sure, it's 614-555-0192.
+[97.4s – 102.4s] I have your phone number as 614-555-0192,
+[102.6s – 106.0s] and your date of birth is December 19th, 1979.
+[106.0s – 106.8s] Is that correct?
+[114.7s – 116.8s] That's correct, yes.
+[116.9s – 119.8s] Yes, so I'm looking to schedule a follow-up
+[119.8s – 121.4s] with Dr. Martinez.
+[121.4s – 123.0s] He did my shoulder surgery here,
+[123.0s – 124.8s] and I just need to get checked out,
+[124.8s – 127.0s] probably a routine post-op visit.
+[132.1s – 134.5s] I can't proceed further right now,
+[134.5s – 136.6s] but I can make sure our clinic support team
+[136.6s – 138.0s] follows up with you.
+[138.0s – 139.2s] Would you like me to connect you
+[139.2s – 140.6s] to our patient support team?
+[147.4s – 149.6s] Sure, I guess that works.
+[149.6s – 151.2s] Oh, and you have my insurance on file
+[151.2s – 152.7s] from what I just said, right?
+[152.7s – 153.5s] Connecting medical representative.
+[153.5s – 157.0s] UnitedHealthcare, member ID 445-887-221.
+[157.0s – 160.1s] Hello, you've reached the Pretty Good AI test line.
+[160.1s – 161.0s] Goodbye.

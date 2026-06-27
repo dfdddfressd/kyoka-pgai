@@ -1,0 +1,11 @@
+{
+  "scenario_id": "04",
+  "scenario_name": "Medication Refill \u2014 Standard",
+  "scenario_tier": 2,
+  "call_sid": "CAf265619f3295a3d0ca1a3942af36c6a8",
+  "tts_provider": "openai",
+  "turn_count": 8,
+  "duration_s": 190.0,
+  "observations": [],
+  "timestamp": "2026-06-26T19:41:17Z"
+}

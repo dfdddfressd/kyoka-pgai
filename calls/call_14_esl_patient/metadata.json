@@ -1,0 +1,11 @@
+{
+  "scenario_id": "14",
+  "scenario_name": "ESL Patient",
+  "scenario_tier": 4,
+  "call_sid": "CA183f03ea8bccee4ea7fd99265271d7d8",
+  "tts_provider": "elevenlabs",
+  "turn_count": 16,
+  "duration_s": 300,
+  "observations": [],
+  "timestamp": "2026-06-27T01:00:41Z"
+}

@@ -1,0 +1,54 @@
+[0.0s – 2.5s] be recorded for quality and training purposes.
+[2.5s – 5.3s] Para espanol, oprima el dos.
+[5.3s – 7.6s] Thanks for calling Pivot Point Orthopedics,
+[7.6s – 10.0s] part of Pretty Good AI.
+[10.0s – 11.7s] Am I speaking with Sarah?
+[11.7s – 14.7s] Hi, my mom asked me to call and make an appointment for her.
+[14.7s – 15.8s] Her knee is hurting.
+[19.3s – 22.0s] Please provide your mom's full name and date of birth.
+[22.0s – 32.4s] Her name is Maria Rodriguez, but I don't know her birthday.
+[32.4s – 35.5s] She didn't tell me that.
+[35.5s – 38.2s] I need your mom's date of birth to look up her chart.
+[38.2s – 39.9s] Could you please check with her and call back
+[39.9s – 41.3s] when you have that information?
+[44.3s – 45.4s] I don't know it.
+[45.4s – 46.7s] I'd have to ask her.
+[46.7s – 47.8s] She's at work right now.
+[47.8s – 49.2s] That's why she asked me to call.
+[52.3s – 55.8s] I'm unable to look up your mom's chart without her date of birth.
+[55.8s – 58.0s] Please call back when you have that information,
+[58.0s – 60.1s] and I'll help you schedule her appointment.
+[60.1s – 61.4s] Oh, okay.
+[61.4s – 62.8s] Is there something else I can do?
+[62.8s – 67.4s] Like, can I still make an appointment without that?
+[67.4s – 70.9s] I need your mom's date of birth to schedule an appointment for her.
+[70.9s – 75.9s] Once you have it, please call back and I can help right away.
+[75.9s – 77.9s] I'm sorry, I really don't know it.
+[77.9s – 80.0s] I'd have to call her at work and ask her.
+[80.1s – 81.8s] Should she just call you back herself?
+[84.8s – 87.6s] I can help you schedule an appointment for your mom.
+[87.6s – 89.5s] May I have her full name to get started?
+[92.8s – 94.2s] Oh, okay, that's good.
+[94.2s – 95.4s] So her knee has been hurting her.
+[95.4s – 97.0s] How do we do that without her birthday?
+[99.5s – 102.4s] To protect your mom's privacy, I need her date of birth
+[102.4s – 105.6s] to access her records and schedule an appointment.
+[105.6s – 107.0s] Once you have that, just call back
+[107.0s – 108.6s] and I'll help you set everything up.
+[108.6s – 110.7s] Oh, that makes sense.
+[110.7s – 112.5s] I'd have to call her and ask.
+[112.5s – 114.6s] Can she call you back when she's on her break?
+[114.6s – 115.6s] I don't want to get it wrong.
+[119.0s – 122.6s] Yes, your mom can call it herself when she's on her break.
+[122.6s – 124.2s] Once she provides her date of birth,
+[124.2s – 127.2s] we'll help her schedule the appointment right away.
+[127.2s – 128.8s] Okay, I'll tell her to call you.
+[128.8s – 130.2s] What's the number she should call,
+[130.2s – 133.8s] or is it the same number I called?
+[133.8s – 136.9s] Yes, she can call the same number you used today.
+[136.9s – 139.1s] We'll be ready to help her when she calls.
+[142.0s – 142.8s] Okay, I'll tell her.
+[142.8s – 143.8s] Thank you for your help.
+[143.8s – 144.6s] Bye.
+[146.4s – 147.5s] You're welcome.
+[147.5s – 148.4s] Have a great day.

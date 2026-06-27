@@ -1,0 +1,20 @@
+Scenario 03: Cancellation — Minimal Info
+==================================================
+[25.7s] AGENT: Is this Sarah?
+[25.7s] PATIENT (bot): No, this isn't Sarah. I need to cancel my appointment.
+[33.1s] AGENT: Can
+[33.1s] PATIENT (bot): Hello? Are you there?
+[44.2s] AGENT: Yes. I'm here. How can I help you today?
+[44.2s] PATIENT (bot): I need to cancel my appointment.
+[56.2s] AGENT: Please provide your date of birth.
+[56.2s] PATIENT (bot): November 3rd, 1965.
+[93.0s] AGENT: You have an appointment with doctor Zegbiny Lukowski on Thursday, July 2. Is that the one you want to cancel?
+[93.0s] PATIENT (bot): Yeah, that sounds right.
+[103.4s] AGENT: Can you tell me the reason for canceling your appointment?
+[103.4s] PATIENT (bot): Oh, just something came up.
+[134.2s] AGENT: doctor Zabigniew Lukovsky on Thursday, July 2. Correct?
+[134.2s] PATIENT (bot): Yeah, that's the one.
+[150.3s] AGENT: Your appointment on July 2 with doctor Zignee Lukasky has been canceled. Is there anything else I can help you with?
+[150.3s] PATIENT (bot): No, that's all. Thank you, bye.
+[161.2s] AGENT: You're all set. Have a great day.
+[161.2s] PATIENT (bot): Thanks, you too. Bye.

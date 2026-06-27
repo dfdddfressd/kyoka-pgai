@@ -1,0 +1,11 @@
+{
+  "scenario_id": "10",
+  "scenario_name": "Barge-In / Interruption",
+  "scenario_tier": 3,
+  "call_sid": "CAaa5b12f5ed9994c383fca4bbbdd11a53",
+  "tts_provider": "elevenlabs",
+  "turn_count": 18,
+  "duration_s": 290.0,
+  "observations": [],
+  "timestamp": "2026-06-27T00:22:41Z"
+}

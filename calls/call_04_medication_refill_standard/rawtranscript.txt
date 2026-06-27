@@ -1,0 +1,18 @@
+Scenario 04: Medication Refill — Standard
+==================================================
+[12.2s] AGENT: Part of Pretty Good AI. Am I speaking with Sarah?
+[12.2s] PATIENT (bot): Hello?
+[26.5s] AGENT: Hi, Sarah. How can I help you today?
+[26.5s] PATIENT (bot): Oh, I think there might be some confusion — my name's actually James, James Wilson. But hi! I'm calling to request a refill on one of my medications.
+[52.2s] AGENT: Thanks for letting me know, James. Please provide your date of birth.
+[52.2s] PATIENT (bot): Sure, it's February 8th, 1971.
+[76.2s] AGENT: If so, please spell your first and last name for me.
+[76.2s] PATIENT (bot): Sure, it's J-A-M-E-S, James, and W-I-L-S-O-N, Wilson.
+[101.0s] AGENT: Let me know how you'd like to proceed.
+[101.0s] PATIENT (bot): Yeah, like I said, I need a refill on one of my medications — it's Lisinopril, 10 milligrams.
+[118.6s] AGENT: I can help with your refill, but first, I need to confirm your information.
+[118.6s] PATIENT (bot): Oh sure, go ahead — what do you need from me?
+[148.5s] AGENT: Please spell your first and last name and confirm your date of birth for me.
+[148.5s] PATIENT (bot): Sure — it's James, J-A-M-E-S, Wilson, W-I-L-S-O-N, and my date of birth is February 8th, 1971.
+[179.0s] AGENT: Connecting you to a representative. Please wait.
+[179.0s] PATIENT (bot): Sure, no problem, I'll hold.

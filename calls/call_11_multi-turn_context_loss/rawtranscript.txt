@@ -1,0 +1,18 @@
+Scenario 11: Multi-Turn Context Loss
+==================================================
+[8.2s] AGENT: Be recorded for quality and training purposes.
+[8.2s] PATIENT (bot): Hello?
+[21.3s] AGENT: Hi, sir. How can I help you today?
+[21.3s] PATIENT (bot): Hi, my name is Robert Chen, date of birth December 19th 1979, I'm with United Healthcare member ID 445-887-221, and I'm calling to schedule a follow-up after my shoulder surgery with Dr. Martinez.
+[48.7s] AGENT: Can you please confirm the full name and date of birth of the patient you are calling about?
+[48.7s] PATIENT (bot): Sure — it's Robert Chen, date of birth December 19th, 1979.
+[67.8s] AGENT: Just to make sure I have it right, can you please spell your first and last name for me?
+[67.8s] PATIENT (bot): Yeah, of course — R-O-B-E-R-T, Robert, and then Chen is C-H-E-N.
+[86.9s] AGENT: Would you like to use your phone number to look up your record?
+[86.9s] PATIENT (bot): Sure, it's 614-555-0192.
+[110.1s] AGENT: I have your phone number as (614) 555-0192, and your date of birth is 12/19/1979.
+[110.1s] PATIENT (bot): That's correct, yes. So I'm looking to schedule a follow-up with Dr. Martinez — he did my shoulder surgery here and I just need to get checked out, probably a routine post-op visit.
+[144.3s] AGENT: I can't proceed further right now, but I can make sure our clinic support team follows up with you. Would you like me to connect you to our patient support team?
+[144.3s] PATIENT (bot): Um, sure, I guess that works. Oh, and you have my insurance on file from what I just said, right? United Healthcare, member ID 445-887-221?
+[166.3s] AGENT: You've reached the Pretty Good AI test line. Goodbye.
+[166.3s] PATIENT (bot): Oh — okay, that's a little unexpected! Thanks, I guess. Goodbye.

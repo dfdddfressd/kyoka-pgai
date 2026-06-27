@@ -1,0 +1,11 @@
+{
+  "scenario_id": "11",
+  "scenario_name": "Multi-Turn Context Loss",
+  "scenario_tier": 3,
+  "call_sid": "CAc7163601102e62ac6cf98c7af3c0993c",
+  "tts_provider": "openai",
+  "turn_count": 8,
+  "duration_s": 168.0,
+  "observations": [],
+  "timestamp": "2026-06-27T00:36:19Z"
+}

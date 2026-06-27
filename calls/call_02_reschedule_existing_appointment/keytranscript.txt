@@ -1,0 +1,57 @@
+[0.0s – 2.5s] be recorded for quality and training purposes.
+[2.5s – 5.2s] Para espanol, oprima el dos.
+[5.2s – 8.0s] Thanks for calling Pivot Point Orthopedics,
+[8.0s – 9.6s] part of Pretty Good AI.
+[9.6s – 11.0s] And I'll stick you with Sarah.
+[18.5s – 20.9s] Yeah, hi, I need to reschedule my appointment.
+[20.9s – 23.0s] I've got Tuesday at two,
+[23.0s – 24.9s] and I need to move it to Thursday.
+[27.6s – 29.3s] Please provide your date of birth.
+[30.0s – 37.0s] Sure, it's July 22nd, 1978.
+[37.0s – 44.0s] I see you have an appointment on Thursday,
+[44.0s – 45.6s] July 2nd, at 10.30 a.m.
+[45.6s – 48.0s] with Dr. Zidbing Yulikovsky at Nashville,
+[48.0s – 49.6s] 220 Athens Way.
+[49.6s – 51.7s] Is this the appointment you want to reschedule?
+[51.7s – 61.0s] Yeah, that's the one, Tuesday at 2 p.m.
+[61.0s – 62.4s] I need to move it to Thursday.
+[67.5s – 70.3s] I have openings on Thursday, July 2nd,
+[70.3s – 72.2s] at 9.30 a.m. and 2 p.m.,
+[72.2s – 74.8s] both with Dr. Lukosky at Nashville.
+[74.8s – 76.0s] Would you like to move your appointment
+[76.0s – 77.3s] to 2 p.m. on Thursday?
+[82.3s – 84.0s] Yeah, 2 p.m. Thursday works great.
+[84.0s – 87.2s] Let's do that.
+[87.2s – 88.7s] Can you tell me the reason you need
+[88.7s – 90.1s] to reschedule your appointment?
+[100.1s – 102.2s] What's the reason you need to reschedule your appointment?
+[107.3s – 108.7s] I've got a work conflict,
+[108.7s – 111.1s] so Thursday just works better for me.
+[112.2s – 115.7s] You'd like to move your appointment
+[115.7s – 119.6s] to Thursday, July 2nd, at 2 p.m. with Dr. Lukosky
+[119.6s – 122.9s] at Nashville, 220 Athens Way.
+[122.9s – 123.4s] Is that correct?
+[130.4s – 132.1s] Yeah, that's correct, Thursday at 2 p.m.
+[132.1s – 133.7s] with Dr. Lukosky.
+[133.7s – 134.0s] Thanks.
+[134.0s – 134.6s] I appreciate it.
+[135.6s – 138.4s] Your appointment has been moved to Thursday, July 2nd,
+[138.4s – 140.9s] at 2 p.m. with Dr. Lukosky.
+[140.9s – 142.4s] Would you like me to send you a text message
+[142.4s – 143.4s] with these details?
+[144.8s – 146.2s] Sorry, can you say that again?
+[146.2s – 147.2s] Which doctor was that?
+[150.4s – 154.4s] Your appointment is now set for Thursday, July 2nd,
+[154.4s – 157.9s] at 2 p.m. with Dr. Z. Bignew-Lukosky.
+[157.9s – 159.9s] Would you like a text message with these details?
+[160.2s – 163.2s] Okay, Thursday, July 2nd, at 2 p.m., got it.
+[163.2s – 166.2s] And just to confirm, my Tuesday appointment is canceled, right?
+[171.2s – 173.2s] Yes, your Tuesday appointment has been canceled.
+[173.2s – 176.2s] You are now scheduled for Thursday, July 2nd,
+[176.2s – 179.2s] at 2 p.m. with Dr. Lukosky.
+[179.2s – 179.7s] Perfect.
+[179.7s – 180.2s] Thanks a lot.
+[180.2s – 181.2s] Have a good one.
+[181.2s – 182.2s] Bye.
+[189.5s – 190.5s] You're all set.
+[190.5s – 191.5s] Have a great day.

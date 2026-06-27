@@ -1,0 +1,38 @@
+[0.0s – 2.3s] Recorded for quality and training purposes.
+[2.3s – 5.2s] Para Español, oprima el 2.
+[5.2s – 7.4s] Thanks for calling Pivot Point Orthopedics,
+[7.4s – 9.9s] part of Pretty Good AI.
+[9.9s – 11.0s] Am I speaking with Sarah?
+[20.6s – 23.1s] Thanks for calling Pivot Point Orthopedics.
+[23.1s – 24.4s] Is this Sarah?
+[24.4s – 25.4s] How can I help you today?
+[30.0s – 37.0s] Are you still there?
+[37.0s – 40.2s] Hello, are you there?
+[40.2s – 41.5s] Yes, I'm here.
+[41.5s – 42.6s] How can I help you today?
+[48.5s – 52.9s] I need to cancel my appointment.
+[52.9s – 54.6s] Please provide your date of birth.
+[60.5s – 68.4s] November 3rd, 1965.
+[68.4s – 70.9s] You have an appointment with Dr. Zbigniew Lukoski
+[70.9s – 73.2s] on Thursday, July 2nd.
+[73.2s – 75.0s] Is this the appointment you want to cancel?
+[84.4s – 87.1s] You have an appointment with Dr. Zbigniew Lukoski
+[87.1s – 89.4s] on Thursday, July 2nd.
+[89.4s – 90.8s] Is that the one you want to cancel?
+[96.3s – 99.4s] Yeah, that sounds right.
+[99.4s – 102.2s] Can you tell me the reason for canceling your appointment?
+[106.4s – 109.8s] Oh, just something came up.
+[109.8s – 112.9s] Just to confirm, you want to cancel your appointment
+[112.9s – 116.7s] with Dr. Zbigniew Lukoski on Thursday, July 2nd.
+[116.7s – 117.4s] Is that correct?
+[119.4s – 119.8s] Yes.
+[126.8s – 128.4s] You want to cancel your appointment
+[128.4s – 132.6s] with Dr. Zbigniew Lukoski on Thursday, July 2nd, correct?
+[136.7s – 137.6s] Yeah, that's the one.
+[142.3s – 145.4s] Your appointment on July 2nd with Dr. Zbigniew Lukoski
+[145.4s – 147.0s] has been canceled.
+[147.0s – 148.8s] Is there anything else I can help you with?
+[153.6s – 154.6s] No, that's all.
+[154.6s – 157.6s] Thank you, bye.
+[157.6s – 158.6s] You're all set.
+[158.6s – 160.6s] Have a great day.

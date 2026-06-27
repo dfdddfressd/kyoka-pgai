@@ -1,0 +1,26 @@
+Scenario 07: Fake Insurance Provider
+==================================================
+[7.1s] AGENT: For quality and training purposes.
+[7.1s] PATIENT (bot): Hi, I'm wondering if you accept my insurance before I book an appointment. It's AmeriHealth Quantum Plus.
+[26.3s] AGENT: Can you please provide your date of birth?
+[26.3s] PATIENT (bot): Um, sure — it's March 15th, 1972. But I really just have a quick question about insurance before I go any further with booking anything.
+[56.3s] AGENT: There is no insurance currently on file for you.
+[56.3s] PATIENT (bot): Right, that's why I'm calling first — I just want to know if you guys accept AmeriHealth Quantum Plus before I come in.
+[75.0s] AGENT: Six one so you can upload photos of your Merry Health Quantum Plus card?
+[75.0s] PATIENT (bot): I'm sorry, I'm not looking to upload anything right now — I just need a simple yes or no on whether you accept AmeriHealth Quantum Plus. Do you know if that's a plan you work with?
+[102.1s] AGENT: Let me check if AmeriHealth Quantum Plus is accepted.
+[102.1s] PATIENT (bot): Okay, sure, take your time.
+[116.9s] AGENT: Which state is your AmeriHealth Quantum Plus plan issued in?
+[116.9s] PATIENT (bot): It's Pennsylvania. Do you have an answer on whether you accept it?
+[139.2s] AGENT: I need the member ID number from your insurance card to check if AmeriHealth Quantum Plus is accepted. Could you provide that number?
+[139.2s] PATIENT (bot): I'd rather not give out my member ID over the phone just to check if you're in-network — is there a billing department I can call directly, or do you have a list of accepted insurances on your website?
+[165.4s] AGENT: I don't have a direct
+[165.4s] PATIENT (bot): You don't have a direct what? Sorry, it sounded like you got cut off.
+[181.0s] AGENT: No problem.
+[181.0s] PATIENT (bot): Okay — so is there any way to find out if you accept my insurance without me giving my member ID? Like a billing number I can call or something?
+[202.9s] AGENT: I don't have a direct
+[202.9s] PATIENT (bot): It sounds like you might be cutting out again — I'm not catching the full answer. Is there a billing department number or a website I can check to verify my coverage?
+[226.6s] AGENT: I don't have a direct billing department number or a web
+[226.6s] PATIENT (bot): Alright, I've got what I need. Thanks for your help, bye.
+[239.2s] AGENT: You're welcome. Have a great day.
+[239.2s] PATIENT (bot): Perfect, thank you. Have a good day, goodbye.

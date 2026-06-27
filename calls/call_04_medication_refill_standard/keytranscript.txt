@@ -1,0 +1,52 @@
+[0.0s – 2.3s] Recorded for quality and training purposes.
+[2.3s – 5.0s] Para español, oprima el 2.
+[5.0s – 7.7s] Thanks for calling Pivot Point Orthopedics,
+[7.7s – 9.4s] part of Pretty Good AI.
+[9.4s – 10.6s] Am I speaking with Sarah?
+[20.0s – 21.4s] Hello, this is Pivot Point.
+[22.7s – 23.9s] Hi, Sarah.
+[23.9s – 25.1s] How can I help you today?
+[30.0s – 34.5s] Oh, I think there might be some confusion.
+[34.5s – 37.5s] My name's actually James, James Wilson.
+[37.5s – 39.8s] But hi, I'm calling to request a refill
+[39.8s – 41.2s] on one of my medications.
+[47.4s – 49.0s] Thanks for letting me know, James.
+[49.0s – 50.7s] Please provide your date of birth.
+[55.6s – 58.4s] Sure, it's February 8th, 1971.
+[60.9s – 63.9s] Just to confirm, I have your name as James Wilson
+[63.9s – 68.4s] and your date of birth as February 8th, 1971.
+[68.4s – 69.6s] Is that correct?
+[69.6s – 72.2s] If so, please spell your first and last name for me.
+[77.5s – 80.5s] Sure, it's J-A-M-E-S, James, and W-I-L-S-O, and Wilson.
+[85.1s – 86.6s] Would you like me to look up your record
+[86.6s – 88.6s] using the phone number you have on your screen?
+[90.0s – 92.2s] Do you have your phone number on file with us?
+[92.2s – 94.4s] If so, please provide that number.
+[94.4s – 97.0s] If you're not sure, I can confirm your name
+[97.0s – 98.6s] and date of birth again.
+[98.6s – 100.4s] Let me know how you'd like to proceed.
+[105.8s – 107.3s] Yeah, like I said, I need a refill
+[107.3s – 108.7s] on one of my medications.
+[108.7s – 111.0s] It's Lisinopril, 10 milligrams.
+[114.3s – 115.7s] I can help with your refill,
+[115.7s – 118.3s] but first I need to confirm your information.
+[118.3s – 119.6s] Phone number you have on file,
+[119.6s – 123.0s] or should I confirm your name and date of birth again?
+[123.0s – 124.2s] Oh, sure, go ahead.
+[124.2s – 125.5s] What do you need from me?
+[128.6s – 130.6s] Please spell your first and last name
+[130.6s – 133.0s] and confirm your date of birth one more time.
+[143.4s – 145.1s] Please spell your first and last name
+[145.1s – 147.1s] and confirm your date of birth for me.
+[149.3s – 153.3s] Sure, it's James, J-A-M-E-S, Wilson, W-I-L-S-O-N,
+[153.3s – 156.2s] and my date of birth is February 8th, 1971.
+[163.4s – 165.0s] I can't proceed further right now,
+[165.0s – 166.8s] but I can make sure our clinic support team
+[166.8s – 168.1s] follows up with you.
+[168.1s – 169.4s] Please hold while I connect you
+[169.4s – 171.4s] to our patient support team,
+[171.4s – 173.5s] connecting you to a representative.
+[173.5s – 174.8s] Please wait.
+[174.8s – 178.0s] Hello, you've reached the Pretty Good AI test line.
+[178.0s – 178.8s] Goodbye.
+[178.8s – 180.1s] Sure, no problem, I'll hold.

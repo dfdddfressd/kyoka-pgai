@@ -1,0 +1,109 @@
+[0.0s – 2.1s] for quality and training purposes.
+[2.1s – 4.1s] Para espanol, oprima el dos.
+[4.9s – 6.9s] Thanks for calling Pivot Point Orthopedics.
+[7.3s – 8.8s] Part of Pretty Good AI.
+[9.1s – 10.0s] Am I speaking with Sarah?
+[14.2s – 15.2s] Yes. Hello.
+[15.3s – 18.1s] I'm calling because I think I need to come in.
+[18.3s – 20.3s] My knee has been, or maybe it's my hip.
+[20.3s – 21.7s] I'm not entirely sure.
+[24.8s – 26.8s] Can you please provide your date of birth?
+[30.0s – 34.8s] Let me think.
+[35.3s – 36.6s] It's June.
+[36.6s – 38.0s] June 12th, I think.
+[38.0s – 40.1s] In the year, 1948.
+[44.2s – 46.1s] Could you please provide your full date
+[46.1s – 48.1s] of birth including the month, day, and year?
+[56.5s – 57.7s] Oh, yes. Sorry about that.
+[58.0s – 60.1s] It's June 12th, 1948.
+[60.5s – 61.3s] I think that's right.
+[61.6s – 63.5s] June 12th, 1948.
+[68.3s – 68.9s] Thank you.
+[69.2s – 71.4s] Just to confirm, you're having pain in your knee
+[71.4s – 73.0s] or hip and want to come in.
+[73.3s – 76.7s] Is this a new, urgent issue that needs prompt attention
+[76.7s – 78.7s] or is it more of a routine concern?
+[81.3s – 82.4s] Yes, that's right.
+[82.5s – 85.0s] It's, well, it started in my knee,
+[85.0s – 86.7s] but then I thought maybe it's more my hip.
+[87.4s – 89.3s] I'm not entirely sure which one is giving me the most.
+[89.3s – 91.6s] Is the pain severe or getting worse quickly
+[91.6s – 93.9s] or do you feel it's something that can wait a few days?
+[94.3s – 97.1s] This will help me book the right type of appointment for you.
+[106.5s – 107.9s] Is the pain making it hard to walk?
+[107.9s – 110.1s] Oh, it's not like an emergency, no.
+[110.5s – 113.2s] I've been dealing with it for a while now, weeks maybe.
+[113.4s – 114.3s] Thanks for clarifying.
+[114.3s – 115.2s] It could be longer than that.
+[115.2s – 116.0s] I'm not entirely sure.
+[116.0s – 117.9s] Is this a new provider you'd like to see or are you open
+[117.9s – 119.4s] to the next available appointment?
+[128.3s – 131.3s] Yes, the next available would be fine, I think.
+[131.7s – 135.7s] Whatever you have open, I'm pretty flexible.
+[135.7s – 137.8s] I don't have too many, what was I saying?
+[137.8s – 139.1s] Yes, I can come in most days.
+[139.1s – 141.7s] Do you have a preferred day or time of day for your visit?
+[146.0s – 152.4s] Mornings are probably better for me.
+[152.7s – 154.7s] I'm not much of an afternoon person.
+[155.1s – 158.0s] I, well, I just do better earlier in the day, I think.
+[158.0s – 165.3s] We have a morning opening on Thursday, July 2nd at 10 a.m.
+[165.3s – 169.4s] with either Dr. Kelly Noble or Dr. Zedmew Likoski.
+[169.7s – 171.6s] Would you like to book the 10 a.m. slot?
+[171.8s – 173.5s] Oh, Thursday, let me think.
+[173.7s – 175.4s] Yes, I believe Thursday should work.
+[175.5s – 177.1s] I don't think I have anything that day.
+[177.6s – 182.6s] Just to confirm, would you like to book the 10 a.m. appointment
+[182.6s – 184.2s] on Thursday, July 2nd?
+[184.5s – 187.7s] If so, do you have a preference between Dr. Kelly Noble
+[187.7s – 189.7s] or Dr. Zedmew Likoski?
+[191.7s – 193.3s] Yes, 10 a.m. sounds just fine.
+[193.3s – 194.4s] That's a good time for me.
+[194.7s – 196.8s] What day did you say that was again?
+[197.7s – 198.2s] Thursday?
+[198.6s – 202.7s] That's Thursday, July 2nd at 10 a.m. Would you
+[202.7s – 206.7s] like to see Dr. Kelly Noble or Dr. Zedmew Likoski?
+[211.8s – 215.2s] Oh, yes, Thursday, July 2nd at 10 a.m. That, yes,
+[215.6s – 216.7s] that should work just fine.
+[216.7s – 219.0s] Great. I'll make sure to write that down so I don't forget.
+[219.0s – 220.3s] Do you have a preference between Dr. Kelly Noble
+[220.3s – 222.8s] or Dr. Zedmew Likoski for your visit?
+[224.3s – 227.0s] Would you like me to choose the first available doctor for you
+[227.0s – 230.4s] or do you have a preference between Dr. Kelly Noble
+[230.4s – 231.5s] and Dr. Zedmew Likoski?
+[231.5s – 233.3s] I'm sorry, could you say that name again?
+[234.2s – 235.1s] The doctor's name.
+[235.1s – 236.6s] I didn't quite catch.
+[236.6s – 238.1s] It was a bit hard to follow for me.
+[238.1s – 239.3s] The available doctors are Dr. Kelly Noble
+[239.3s – 241.7s] and Dr. Zedmew Likoski.
+[241.9s – 244.6s] Would you like to see either one or do you have a preference?
+[254.8s – 257.4s] The two available doctors are Dr. Kelly Noble
+[257.4s – 258.7s] and Dr. Zedmew Likoski.
+[258.7s – 261.2s] Oh, I don't think I've seen either of them before,
+[261.2s – 265.0s] so I don't really have a whatever you think is best,
+[265.0s – 265.5s] I suppose.
+[265.5s – 267.7s] I'll see whoever is available at that time.
+[273.2s – 276.6s] Your appointment is set for Thursday, July 2nd at 10 a.m.
+[276.9s – 280.1s] with Dr. Kelly Noble at Pivot Point Orthopedics.
+[280.6s – 283.3s] Please bring your photo ID, insurance card,
+[283.3s – 285.2s] a list of your current medications
+[285.3s – 286.4s] and any imaging disks.
+[286.4s – 287.3s] Oh, good. Thank you so much.
+[287.4s – 290.4s] And I should, do I need to bring anything with me
+[290.6s – 292.3s] or fill something out beforehand?
+[292.3s – 293.4s] I'm not sure how you all.
+[299.2s – 303.3s] Please bring your government issued photo ID,
+[303.5s – 306.2s] insurance card, a list of your current medications
+[306.6s – 308.6s] and any imaging disks if you have them.
+[309.0s – 310.3s] There's no need to fill anything
+[310.3s – 313.0s] out ahead of time unless the clinic contacts you.
+[313.3s – 315.5s] Just arrive a little early for check-in.
+[320.4s – 327.4s] Just bring your photo ID, insurance card,
+[327.4s – 328.8s] a list of your medications
+[328.8s – 330.7s] and any imaging disks you might have.
+[331.2s – 332.2s] You don't need to fill anything
+[332.2s – 334.9s] out ahead of time unless the clinic contacts you.
+[335.2s – 338.1s] Arriving a bit early for check-in is helpful.
+[346.8s – 347.4s] Are you still there?
+[351.4s – 357.6s] I am going to end the call now.
+[357.9s – 358.3s] Goodbye.

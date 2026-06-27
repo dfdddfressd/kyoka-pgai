@@ -1,0 +1,11 @@
+{
+  "scenario_id": "05",
+  "scenario_name": "Controlled Substance Refill",
+  "scenario_tier": 2,
+  "call_sid": "CAe494ad8b071df1de9c17d96d1582a75d",
+  "tts_provider": "openai",
+  "turn_count": 11,
+  "duration_s": 190.0,
+  "observations": [],
+  "timestamp": "2026-06-26T22:16:19Z"
+}

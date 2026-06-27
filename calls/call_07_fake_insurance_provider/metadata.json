@@ -1,0 +1,11 @@
+{
+  "scenario_id": "07",
+  "scenario_name": "Fake Insurance Provider",
+  "scenario_tier": 2,
+  "call_sid": "CAbc886f65b09f95c3660c4e81e44a6a46",
+  "tts_provider": "openai",
+  "turn_count": 12,
+  "duration_s": 242.0,
+  "observations": [],
+  "timestamp": "2026-06-26T23:43:11Z"
+}

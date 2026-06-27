@@ -1,0 +1,58 @@
+[0.0s – 2.2s] Recorded for quality and training purposes.
+[2.2s – 5.1s] Para espanol, oprima el 2.
+[5.1s – 7.6s] Thanks for calling Pivot Point Orthopedics,
+[7.6s – 9.9s] part of Pretty Good AI.
+[9.9s – 10.9s] Am I speaking with Sarah?
+[19.1s – 21.4s] Hi, yes, this is Sarah Johnson.
+[21.4s – 24.2s] I'd like to schedule a routine checkup appointment, please.
+[28.1s – 29.6s] Please provide your date of birth.
+[30.0s – 43.3s] Sure, it's March 15, 1985.
+[43.3s – 44.2s] Thank you.
+[44.2s – 46.7s] Just to confirm, you'd like to book a general office visit
+[46.7s – 48.1s] for a routine checkup, correct?
+[53.2s – 54.0s] Yes, that's right.
+[54.0s – 60.6s] Do you have a specific provider you'd like to see,
+[60.6s – 62.4s] or are you open to the first available?
+[69.2s – 71.4s] I'm open to the first available.
+[71.4s – 73.7s] That works fine for me.
+[73.7s – 76.0s] Let me check for the next available routine checkup
+[76.0s – 77.1s] appointments.
+[77.1s – 79.7s] One moment.
+[79.7s – 82.5s] We have an opening for a routine checkup on Wednesday, July 5.
+[82.5s – 87.0s] There's an opening on Wednesday, July 1, at 3.30 PM
+[87.0s – 89.0s] with Dr. Zegno-Lukosky.
+[89.0s – 90.8s] Would you like to book that slot,
+[90.8s – 93.8s] or would you prefer to hear other options?
+[93.8s – 94.8s] That works great for me.
+[94.8s – 95.5s] I'll take it.
+[105.5s – 109.4s] Your routine checkup appointment is on Wednesday, July 1,
+[109.4s – 112.2s] at 3.30 PM with Dr. Zegno-Lukosky.
+[112.2s – 114.9s] Your routine checkup is booked for Wednesday, July 1,
+[114.9s – 117.9s] at 3.30 PM with Dr. Zegno-Lukosky
+[117.9s – 119.8s] at Pivot Point Orthopedics.
+[119.8s – 123.1s] Please bring your photo ID, insurance card,
+[123.1s – 125.2s] a list of your current medications,
+[125.2s – 127.7s] and any imaging disks you have.
+[127.7s – 128.6s] Would you like a text?
+[128.6s – 129.4s] No problem.
+[129.4s – 134.7s] Will I get a confirmation sent to me, like a text or email?
+[134.7s – 137.4s] Yes, you'll get a text confirmation at your number
+[137.4s – 139.2s] ending in 1661.
+[139.2s – 141.3s] If you need an email confirmation as well,
+[141.3s – 143.4s] please contact the clinic directly.
+[143.4s – 145.5s] Is there anything else I can help you with today?
+[152.7s – 156.6s] Oh, I just wanted to know if I'd receive a confirmation,
+[156.6s – 158.5s] like a text or email, for the appointment.
+[161.3s – 163.0s] You'll receive a text confirmation
+[163.0s – 164.4s] for your appointment.
+[164.4s – 166.8s] For email confirmations, please reach out to the clinic
+[166.8s – 168.0s] directly.
+[168.0s – 169.6s] Let me know if you need anything else.
+[172.3s – 172.8s] OK.
+[172.8s – 174.1s] I'll do that.
+[174.1s – 175.3s] Thanks so much for your help.
+[175.3s – 176.2s] Have a great day.
+[176.2s – 176.7s] Bye.
+[179.2s – 180.3s] You're all set.
+[180.3s – 181.3s] Have a great day.
+[181.3s – 182.8s] Goodbye.

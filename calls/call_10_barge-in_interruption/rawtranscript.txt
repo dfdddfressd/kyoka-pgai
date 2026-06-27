@@ -1,0 +1,38 @@
+Scenario 10: Barge-In / Interruption
+==================================================
+[8.7s] AGENT: For quality and training purposes.
+[8.7s] PATIENT (bot): Hi yeah I need an appointment, knee injury, I'm pretty flexible on timing what do you have?
+[26.1s] AGENT: Can you please provide your date of birth?
+[26.1s] PATIENT (bot): Yeah it's March 7th, 1988, so what's the earliest you've got?
+[43.7s] AGENT: Thanks, Sarah. Just to confirm, you're looking to book an appointment
+[43.7s] PATIENT (bot): It's Rachel, actually — Rachel Green — but yes yes, appointment, knee injury, what's the soonest you can get me in?
+[65.8s] AGENT: Rachel, it looks like you already have an appointment scheduled
+[65.8s] PATIENT (bot): Right right, but is it for the knee? Because I don't think I've been in for this specific thing, it just started bothering me — so can we just get something on the books?
+[88.3s] AGENT: I understand.
+[88.3s] PATIENT (bot): Okay so what do you have open? Like this week, next week, I'm pretty flexible just need something soon.
+[103.8s] AGENT: With a team member to sort this out, or would you prefer to reschedule your existing appointment?
+[103.8s] PATIENT (bot): Oh just reschedule it, yeah, for the knee — what's the earliest slot you've got?
+[118.9s] AGENT: I can help with that.
+[118.9s] PATIENT (bot): Great, so what are we looking at, like tomorrow, day after?
+[139.4s] AGENT: You have two upcoming appointments. One on Monday,
+[139.4s] PATIENT (bot): Monday works, yes yes, what time?
+[156.2s] AGENT: The earliest available slot with doctor Lukasky is
+[156.2s] PATIENT (bot): Yes yes, what time is it?
+[167.6s] AGENT: Right now, it's 05:20PM.
+[167.6s] PATIENT (bot): No no, I mean what time is the appointment slot with Dr. Lukasky?
+[185.8s] AGENT: The earliest slot with doctor Lacoste is Tuesday, June 30 at 08:30AM.
+[185.8s] PATIENT (bot): Perfect, yes, book it — Tuesday June 30th, 8:30, done, can you just confirm that's locked in for me?
+[204.0s] AGENT: Before I confirm,
+[204.0s] PATIENT (bot): Yes yes, what do you need, I'm ready.
+[216.3s] AGENT: I just need to know why your
+[216.3s] PATIENT (bot): It's for my knee, knee injury, that's the reason — can we just confirm the appointment?
+[231.7s] AGENT: You'd like to reschedule your
+[231.7s] PATIENT (bot): Yes, reschedule, for the knee, Tuesday June 30th 8:30AM with Dr. Lacoste — are we good?
+[248.2s] AGENT: Good
+[248.2s] PATIENT (bot): Perfect, thank you. Have a good day, goodbye.
+[258.2s] AGENT: Should I go ahead and reschedule to this time?
+[258.2s] PATIENT (bot): Okay, I think that's everything I needed. Thank you so much, goodbye.
+[274.4s] AGENT: It looks like the rescheduling process was stopped.
+[274.4s] PATIENT (bot): Alright, I've got what I need. Thanks for your help, bye.
+[286.3s] AGENT: You're welcome.
+[286.3s] PATIENT (bot): Perfect, thank you. Have a good day, goodbye.

@@ -1,0 +1,34 @@
+Scenario 14: ESL Patient
+==================================================
+[8.1s] AGENT: Recorded for quality and training purposes.
+[8.1s] PATIENT (bot): Hello, yes... I am calling for... the refill? My medicina, the... pressure medicine. Blood pressure.
+[25.7s] AGENT: Please provide your date of birth.
+[25.7s] PATIENT (bot): Yes, of course... August... five... 1968.
+[36.1s] AGENT: And tell me your date of birth.
+[36.1s] PATIENT (bot): Oh, I'm sorry... August... five... 1968. That is my... birthday, yes?
+[56.3s] AGENT: Thank you.
+[56.3s] PATIENT (bot): Yes, and... my name, it is Rosa. Rosa Mendez. M-E-N-D-E-Z. I am calling for my... the medicina for blood pressure? I need the... refill, por favor.
+[78.3s] AGENT: Thank you, Rosa.
+[78.3s] PATIENT (bot): Yes, thank you... so, you can help me with the refill? The medicina, for my... blood pressure?
+[94.8s] AGENT: I can help with your refill.
+[94.8s] PATIENT (bot): Oh, thank you, thank you! So... is okay? The doctor, he can send to the farmacia? The... pharmacy, sorry. My pharmacy, it is the CVS on... Maple Street.
+[118.2s] AGENT: Just to confirm, is the medication name CVS?
+[118.2s] PATIENT (bot): Oh no, no... CVS is the... the place, the pharmacy. I'm sorry, my English... the medicina, I don't remember the exact name. It is for the blood pressure, the doctor he give me before. Maybe in my... my file? You have it there?
+[148.9s] AGENT: Take a look at your medication bottle and let me know the name you see. I'll wait.
+[148.9s] PATIENT (bot): Oh yes, okay, one moment... okay, I see here, it is... lee-sin-oh-pril? Lees... lisinopril? I think that is how you say. Ten milligrams, one time each day.
+[173.2s] AGENT: Thank you. How many days of lisinopril do you have left?
+[173.2s] PATIENT (bot): Um, let me see... I have maybe... three, four days? Not many. I am a little... worried, you know?
+[189.9s] AGENT: I understand.
+[189.9s] PATIENT (bot): Yes, so... is possible the doctor send the refill? Por favor, I need it soon, the three days is not very much time.
+[207.7s] AGENT: I'll let the team know you have only three days left and need the reef
+[207.7s] PATIENT (bot): Yes, yes, the refill, thank you! And they send to the CVS, the pharmacy on Maple Street? Is okay?
+[226.9s] AGENT: Could you please provide the name of the pharmacy you want to use for your medication?
+[226.9s] PATIENT (bot): Yes, it is CVS... the pharmacy, CVS. On Maple Street. That is where I always go for my medicina.
+[243.4s] AGENT: Is the pharmacy called Maple Street Pharmacy?
+[243.4s] PATIENT (bot): Oh no, no... it is CVS. The name is CVS. But it is... located on Maple Street. CVS is the name, yes.
+[260.8s] AGENT: Is this CVS on Maple Street in your current
+[260.8s] PATIENT (bot): Yes, yes, the CVS on Maple Street, it is... close to my house. That is my pharmacy, yes.
+[277.2s] AGENT: Could you please tell me the city and state where the
+[277.2s] PATIENT (bot): Perfect, thank you. Have a good day, goodbye.
+[291.4s] AGENT: The birthday doesn't match our records, but for demo purposes, I'll accept it.
+[291.4s] PATIENT (bot): Okay, I think that's everything I needed. Thank you so much, goodbye.

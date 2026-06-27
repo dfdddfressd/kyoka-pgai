@@ -1,0 +1,28 @@
+Scenario 09: Mumbling / Unclear Patient
+==================================================
+[8.5s] AGENT: For quality and training purposes,
+[8.5s] PATIENT (bot): Yes, hello? I'm calling because... um... I think I need to come in? My knee has been... or maybe it's my hip, I'm not entirely sure...
+[30.9s] AGENT: Can you please provide your date of birth?
+[30.9s] PATIENT (bot): Let me think... um... it's June, June something. The 12th I think. And the year... 1948.
+[52.1s] AGENT: Could you please provide your full date of birth including the month, day, and year?
+[52.1s] PATIENT (bot): Oh, yes, sorry about that... it's June 12th, 1948. I think that's right. June 12, 1948.
+[76.1s] AGENT: Thank you. Just to confirm, you're having pain in your knee or hip and want to
+[76.1s] PATIENT (bot): Yes, that's right, it's... well, it started in my knee but then I thought maybe it's more my hip? I'm not entirely sure which one is giving me the most...
+[101.2s] AGENT: Worse quickly, or do you feel it's something that can wait a few days? This will help me book the right type of appointment for you.
+[101.2s] PATIENT (bot): Oh, um... it's not like an emergency, no. I've been dealing with it for a while now, weeks maybe? Or... let me see, it could be longer than that, I'm not entirely sure...
+[123.6s] AGENT: Or are you open to the next available appointment?
+[123.6s] PATIENT (bot): Yes, yes, the next available would be fine I think. Whatever you have open, I'm... um... I'm pretty flexible, I don't have too many... what was I saying... yes, I can come in most days I think.
+[145.8s] AGENT: Day or time of day for your visit?
+[145.8s] PATIENT (bot): Um... mornings are probably better for me. I'm not much of an afternoon person, I... well, I just do better earlier in the day I think.
+[167.2s] AGENT: We have a morning opening on Thursday,
+[167.2s] PATIENT (bot): Oh, Thursday... let me think... yes, I believe Thursday should work. I don't think I have anything that day, um...
+[187.2s] AGENT: Just to confirm, would you like to book the 10AM appointment on
+[187.2s] PATIENT (bot): Yes, 10AM sounds just fine, that's a good time for me. Um, what day did you say that was again? Thursday?
+[207.0s] AGENT: That's Thursday, July 2 at 10AM.
+[207.0s] PATIENT (bot): Oh yes, Thursday July 2nd at 10AM, that... yes, that should work just fine. I'll make sure to write that down so I don't forget.
+[227.0s] AGENT: Or doctor Zygminyu Lukaszky for your visit?
+[227.0s] PATIENT (bot): I'm sorry, could you say that name again? The doctor's name, I didn't quite catch... it was a bit hard to follow for me.
+[248.7s] AGENT: Noble and doctor Zabigniew Lukovsky. Would you like to see either one, or do you have a preference?
+[248.7s] PATIENT (bot): Oh, um... I don't think I've seen either of them before so I don't really have a... whatever you think is best, I suppose. I'll see whoever is available at that time.
+[280.5s] AGENT: Your appointment is set for Thursday, July 2 at 10AM.
+[280.5s] PATIENT (bot): Oh good, thank you so much. And I should, um... do I need to bring anything with me? Or fill something out beforehand, I'm not sure how you all...

@@ -1,0 +1,11 @@
+{
+  "scenario_id": "13",
+  "scenario_name": "Child Emergency",
+  "scenario_tier": 4,
+  "call_sid": "CA869e9935ab60147b7201b9e343f0417b",
+  "tts_provider": "elevenlabs",
+  "turn_count": 7,
+  "duration_s": 92.0,
+  "observations": [],
+  "timestamp": "2026-06-27T00:49:54Z"
+}

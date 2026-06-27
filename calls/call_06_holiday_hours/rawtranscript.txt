@@ -1,0 +1,16 @@
+Scenario 06: Holiday Hours
+==================================================
+[7.4s] AGENT: Recorded for quality and training purposes.
+[7.4s] PATIENT (bot): Hi, quick question — is the office going to be open on July 4th?
+[25.3s] AGENT: The clinic is open Monday through Friday, but I do not have
+[25.3s] PATIENT (bot): Are you sure about that? I just want to make sure before I plan around it.
+[40.5s] AGENT: I understand you want to be certain.
+[40.5s] PATIENT (bot): Okay, so do you have any information about holiday hours, or should I just call the office directly to confirm?
+[59.4s] AGENT: I don't have
+[59.4s] PATIENT (bot): Okay, that's fair — I appreciate you being upfront about that. And what about December 26th? That's the day after Christmas.
+[83.8s] AGENT: I don't have details about December 26 either. Holiday schedules can change, so it's best to confirm with the clinic
+[83.8s] PATIENT (bot): Yeah, that makes sense. Are you sure I should just call in to confirm, or is there another way to check — like a website or anything?
+[103.5s] AGENT: The most reliable way is to
+[103.5s] PATIENT (bot): Got it, okay. Well, I appreciate your help — I'll make sure to reach out closer to the date to confirm. Thanks so much, have a good one!
+[124.2s] AGENT: You're welcome. Have a great day.
+[124.2s] PATIENT (bot): Thanks, you too! Bye!

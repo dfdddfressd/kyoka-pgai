@@ -1,0 +1,15 @@
+# environments (add your local/example one)
+.env
+
+# Audio cache (for Deepgram)
+audio_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

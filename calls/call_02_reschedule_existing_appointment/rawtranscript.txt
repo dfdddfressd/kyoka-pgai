@@ -1,0 +1,22 @@
+Scenario 02: Reschedule Existing Appointment
+==================================================
+[12.3s] AGENT: Am I speaking with Sarah?
+[12.3s] PATIENT (bot): Yeah hi, I need to reschedule my appointment. I've got Tuesday at 2 and I need to move it to Thursday.
+[30.5s] AGENT: Please provide your date of birth.
+[30.5s] PATIENT (bot): Sure, it's July 22, 1978.
+[53.6s] AGENT: Is this the appointment you wanna reschedule?
+[53.6s] PATIENT (bot): Yeah, that's the one — Tuesday at 2pm, I need to move it to Thursday.
+[79.0s] AGENT: at 09:30AM and 2PM, both with doctor Lukowski at Nashville. Would you like to move your appointment to 2PM on Thursday?
+[79.0s] PATIENT (bot): Yeah, 2pm Thursday works great, let's do that.
+[103.8s] AGENT: What's the reason you need to reschedule your appointment?
+[103.8s] PATIENT (bot): I've got a work conflict, so Thursday just works better for me.
+[125.4s] AGENT: 2PM with doctor Lukowski at Nashville, 220 Athens Way. Is that correct?
+[125.4s] PATIENT (bot): Yeah, that's correct, Thursday at 2pm with Dr. Lukowski. Thanks, I appreciate it!
+[147.3s] AGENT: 2PM with doctor Lukaszky.
+[147.3s] PATIENT (bot): Sorry, can you say that again? Which doctor was that?
+[163.8s] AGENT: Your appointment is now set for Thursday, July 2 at 2PM with doctor Z Bigniew Lukaske.
+[163.8s] PATIENT (bot): Okay, Thursday July 2nd at 2pm, got it. And just to confirm, my Tuesday appointment is cancelled, right?
+[183.0s] AGENT: Yes. Your Tuesday appointment has been canceled.
+[183.0s] PATIENT (bot): Perfect, thanks a lot. Have a good one.
+[195.4s] AGENT: You're all set. Have a great day.
+[195.4s] PATIENT (bot): Thanks, you too. Bye.

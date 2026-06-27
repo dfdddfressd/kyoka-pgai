@@ -1,0 +1,11 @@
+{
+  "scenario_id": "03",
+  "scenario_name": "Cancellation \u2014 Minimal Info",
+  "scenario_tier": 1,
+  "call_sid": "CA617d21093e0cdb3fb6ed54735e7f4914",
+  "tts_provider": "openai",
+  "turn_count": 9,
+  "duration_s": 166.0,
+  "observations": [],
+  "timestamp": "2026-06-26T19:23:06Z"
+}

@@ -1,0 +1,109 @@
+[0.0s – 2.4s] Recorded for quality and training purposes.
+[2.4s – 5.0s] Para español, oprima el dos.
+[5.0s – 7.6s] Thanks for calling Pivot Point Orthopedics,
+[7.6s – 9.2s] part of Pretty Good AI.
+[9.2s – 10.5s] Am I speaking with Sarah?
+[13.5s – 15.4s] Hi, yeah, I need an appointment, knee injury.
+[15.4s – 17.8s] I'm pretty flexible on timing, what do you have?
+[20.1s – 22.2s] Can you please provide your date of birth?
+[22.2s – 31.3s] Yeah, it's March 7th, 1988, so what's the earliest you've got?
+[36.7s – 37.7s] Thanks, Sarah.
+[37.7s – 40.1s] Just to confirm, you're looking to book an appointment
+[40.1s – 41.6s] for a knee injury.
+[41.6s – 44.2s] Is this an urgent concern that needs prompt attention,
+[44.2s – 47.4s] or is it more of a routine issue?
+[47.4s – 48.8s] It's Rachel, actually.
+[48.8s – 49.8s] Rachel Green.
+[49.8s – 52.1s] But yes, yes, appointment, knee injury.
+[52.1s – 53.7s] What's the soonest you can get me in?
+[59.2s – 60.7s] Rachel, it looks like you already
+[60.7s – 63.7s] have an appointment scheduled for a knee injury.
+[63.7s – 66.1s] If you'd like, I can help you reschedule or cancel
+[66.1s – 67.2s] that appointment.
+[67.2s – 68.9s] Would you like to make a change, or do you
+[68.9s – 70.6s] need to speak with someone from our team?
+[70.6s – 71.9s] Right, right.
+[71.9s – 73.6s] But is it for the knee?
+[73.6s – 76.0s] Because I don't think I've been in for this specific thing.
+[76.0s – 78.0s] It just started bothering me.
+[78.0s – 79.8s] So can we just get something on the books?
+[82.9s – 84.0s] I understand.
+[84.0s – 86.1s] The system shows you already have an appointment
+[86.1s – 89.8s] booked for an acute issue, which usually means a recent injury
+[89.8s – 90.6s] or urgent concern.
+[90.6s – 92.8s] OK, so what do you have open, like this week?
+[92.8s – 94.0s] Next week, I'm pretty flexible.
+[94.0s – 95.0s] Just need something soon.
+[95.0s – 97.2s] Would you like to speak with a team member to sort this out,
+[97.2s – 98.6s] or would you prefer to reschedule
+[98.6s – 100.2s] your existing appointment?
+[106.2s – 108.5s] Oh, just reschedule it, yeah, for the knee.
+[108.5s – 110.0s] What's the earliest slot you've got?
+[113.1s – 114.5s] I can help with that.
+[114.5s – 116.6s] Let me check for the earliest available time
+[116.6s – 119.5s] to reschedule your appointment for your knee injury.
+[119.5s – 120.9s] One moment.
+[120.9s – 121.4s] Great.
+[121.4s – 123.9s] So what are we looking at, like tomorrow, day after?
+[132.0s – 135.2s] You have two upcoming appointments, one on Monday,
+[135.2s – 139.9s] June 29th at 115 PM with Dr. Lukosky,
+[139.9s – 141.4s] and another on Thursday, July 9th.
+[141.4s – 142.4s] Monday works, yes, yes.
+[142.4s – 142.9s] What time?
+[148.8s – 151.6s] The earliest available slot with Dr. Lukosky
+[151.6s – 155.6s] is Tuesday, June 30th at 8.30 AM in Nashville.
+[155.6s – 158.1s] There's also 1.45 PM that day, or Wednesday, July 6th.
+[158.1s – 161.3s] Yes, yes, what time is it?
+[161.3s – 163.8s] Right now, it's 5.20 PM.
+[163.8s – 169.6s] Would you like to take the 8.30 AM slot on Tuesday, June 30th?
+[169.6s – 171.5s] No, no, I mean, what time is the appointment slot
+[171.5s – 172.5s] with Dr. Lukosky?
+[175.6s – 177.6s] The earliest slot with Dr. Lukosky
+[177.6s – 180.7s] is Tuesday, June 30th at 8.30 AM.
+[180.7s – 183.2s] Would you like to reschedule your appointment to that time?
+[188.6s – 189.3s] Perfect.
+[189.3s – 190.8s] Yes, book it.
+[190.8s – 193.3s] Tuesday, June 30th, 8.30, done.
+[193.3s – 195.1s] Can you just confirm that's locked in for me?
+[196.0s – 197.9s] Before I confirm, can you tell me
+[197.9s – 200.0s] the reason you need to reschedule your appointment?
+[203.3s – 204.6s] Yes, yes, what do you need?
+[204.6s – 205.1s] I'm ready.
+[207.9s – 210.8s] I just need to know why you're rescheduling your appointment.
+[210.8s – 213.8s] For example, is it due to a schedule conflict,
+[213.8s – 216.6s] personal reasons, or something else?
+[216.6s – 218.0s] It's for my knee-knee injury.
+[218.0s – 219.0s] That's the reason.
+[219.0s – 220.5s] Can we just confirm the appointment?
+[220.6s – 223.0s] You'd like to reschedule your appointment to Tuesday,
+[223.0s – 227.8s] June 30th at 8.30 AM with Dr. Lukosky in Nashville
+[227.8s – 228.9s] for your knee-knee injury?
+[228.9s – 230.1s] Yes, reschedule for the knee.
+[230.1s – 230.7s] Is that correct?
+[230.7s – 233.2s] Tuesday, June 30th, 8.30 AM with Dr. Lukosky.
+[233.2s – 233.8s] Are we good?
+[237.5s – 239.1s] Just to clarify, your appointment
+[239.1s – 243.9s] will be with Dr. Lukosky, not Dr. Lukosky, on Tuesday, June 30th
+[243.9s – 244.4s] at 8.30 AM.
+[244.4s – 244.9s] Perfect.
+[244.9s – 245.4s] Thank you.
+[245.4s – 246.1s] Have a good day.
+[250.7s – 251.2s] Goodbye.
+[251.2s – 252.5s] At 6.30 AM in Nashville.
+[252.5s – 254.5s] Should I go ahead and reschedule to this time?
+[258.7s – 260.6s] OK, I think that's everything I needed.
+[260.6s – 261.4s] Thank you so much.
+[261.4s – 261.9s] Goodbye.
+[266.4s – 269.2s] It looks like the rescheduling process was stopped.
+[269.2s – 272.3s] If you still want to reschedule your appointment for your knee,
+[272.3s – 275.0s] I can connect you to our support team or try again.
+[275.0s – 276.4s] All right, I've got what I need.
+[276.4s – 277.2s] Thanks for your help.
+[277.2s – 277.7s] Bye.
+[280.1s – 281.2s] You're welcome.
+[281.2s – 283.4s] If you need anything else, just give us a call.
+[283.4s – 284.0s] Take care.
+[286.7s – 287.2s] Perfect.
+[287.2s – 287.7s] Thank you.
+[287.7s – 288.3s] Have a good day.
+[288.3s – 289.9s] Goodbye.

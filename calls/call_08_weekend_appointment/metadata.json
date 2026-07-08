@@ -2,10 +2,11 @@
   "scenario_id": "08",
   "scenario_name": "Weekend Appointment",
   "scenario_tier": 2,
-  "call_sid": "CA71bf5178d709a95ce82a853911fffad8",
   "tts_provider": "openai",
-  "turn_count": 13,
-  "duration_s": 300,
+  "turn_count": 16,
+  "duration_s": 276.0,
+  "recording_url": null,
+  "recording_sid": null,
   "observations": [],
-  "timestamp": "2026-06-26T23:54:56Z"
+  "timestamp": "2026-06-27T03:07:09Z"
 }

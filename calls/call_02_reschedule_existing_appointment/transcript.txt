@@ -1,0 +1,22 @@
+Scenario 02: Reschedule Existing Appointment
+==================================================
+[8.1s] AGENT: Be recorded for quality and training purposes.
+[8.1s] PATIENT (bot): Hello?
+[20.5s] AGENT: Hi, Sarah. How can I help you today?
+[20.5s] PATIENT (bot): Hi, yeah, it's Michael actually — Michael Torres. I need to reschedule my appointment. I've got Tuesday at 2 and I need to move it to Thursday.
+[49.6s] AGENT: Can you please provide your date of birth as well?
+[49.6s] PATIENT (bot): Sure, July 22nd, 1978.
+[72.8s] AGENT: Just to confirm, I have your name as Michael Torres, and your date of birth is 07/22/1978. Is that correct? If so, please spell your first and my name for me.
+[72.8s] PATIENT (bot): Yeah, that's correct. First name Michael, M-I-C-H-A-E-L, last name Torres, T-O-R-R-E-S.
+[92.9s] AGENT: Would you like to use your phone number to look up your record?
+[92.9s] PATIENT (bot): I've got a confirmation number if that helps — it's 4821.
+[109.2s] AGENT: I'm not able to use a
+[109.2s] PATIENT (bot): You're not able to use a confirmation number? Okay, um, I can give you my phone number then, whatever works to pull me up.
+[130.0s] AGENT: The phone number you have on file with us. If not, please confirm your first and last name
+[130.0s] PATIENT (bot): It's Michael Torres.
+[142.9s] AGENT: Thank you. Can you please confirm your date of birth as well?
+[142.9s] PATIENT (bot): Yeah, July 22nd, 1978.
+[160.1s] AGENT: I can't proceed further right now, but I can make sure our clinics
+[160.1s] PATIENT (bot): Sorry, you're breaking up a little — can you say that again?
+[173.1s] AGENT: Reached the Pretty Good AI test line. Goodbye.
+[173.1s] PATIENT (bot): Oh, okay. Thanks anyway, bye.

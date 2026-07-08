@@ -2,10 +2,12 @@
   "scenario_id": "02",
   "scenario_name": "Reschedule Existing Appointment",
   "scenario_tier": 1,
-  "call_sid": "CAca7f6c51062f2af97c3e0a433ec45bfd",
+  "call_sid": "CA5f24aa77f50f711601605b7ad7ce79ce",
   "tts_provider": "openai",
   "turn_count": 10,
-  "duration_s": 200.0,
+  "duration_s": 176.0,
+  "recording_url": null,
+  "recording_sid": null,
   "observations": [],
-  "timestamp": "2026-06-26T18:35:48Z"
+  "timestamp": "2026-06-27T04:05:26Z"
 }
